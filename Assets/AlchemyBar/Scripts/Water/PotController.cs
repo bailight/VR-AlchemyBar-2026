@@ -2,14 +2,11 @@ using UnityEngine;
 
 public class PotController : MonoBehaviour
 {
-    [Header("水面视觉")]
     public Renderer waterRenderer; 
     public float initialWaterHeight = 0.5f; 
     public float maxWaterHeight = 1.0f;     
     
-    [Header("接水参数")]
     public float heightPerDrop = 0.02f;
-    [Tooltip("颜色渐变速度，数字越大变色越快")]
     public float colorMixSpeed = 1.5f;
 
     private float currentWaterHeight;
